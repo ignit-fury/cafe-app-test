@@ -1,0 +1,6 @@
+{
+  "name": "Heart & Brew",
+  "description": "An elegant, interactive customer-facing web application and management dashboard for Heart & Brew Cafe and Restro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
